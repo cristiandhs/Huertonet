@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "194529253742",
+    "project_id": "huertonet-bce82",
+    "storage_bucket": "huertonet-bce82.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:194529253742:android:d275ffcb37abd21961097f",
+        "android_client_info": {
+          "package_name": "com.example.huertonet"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCtxKLp_SZGPU8-VOtlR20tpDhvWh5IyZ8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
